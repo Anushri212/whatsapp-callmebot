@@ -1,0 +1,16 @@
+{
+  "name": "whatsapp-callmebot-reminder",
+  "version": "1.0.0",
+  "description": "WhatsApp renewal reminder bot using CallMeBot (100% Free)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
